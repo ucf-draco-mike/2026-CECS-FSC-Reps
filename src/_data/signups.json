@@ -1,6 +1,6 @@
 {
   "_note": "GENERATED FILE — do not edit by hand. Produced by scripts/sync-formspree.mjs from Formspree submissions. Only name + department + rank + Faculty Senate membership are stored (no emails). One entry per person: the latest submission wins, so re-submitting updates or withdraws earlier interest.",
-  "generatedAt": "2027-01-01T23:26:08.144Z",
+  "generatedAt": "2027-01-02T13:22:47.720Z",
   "totalSubmissions": 17,
   "byCommittee": {
     "admissions-standards": [
